@@ -1,0 +1,77 @@
+{
+  "referenceDate": "2026-12-18",
+  "items": [
+    {
+      "label": "ID document",
+      "amount": 0,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "identity"
+    },
+    {
+      "label": "Proof of income",
+      "amount": 0,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "means"
+    },
+    {
+      "label": "Proof of address",
+      "amount": 15,
+      "weight": 4,
+      "done": false,
+      "flag": false,
+      "days": 5,
+      "group": "means"
+    },
+    {
+      "label": "Case documents",
+      "amount": 40,
+      "weight": 5,
+      "done": true,
+      "flag": true,
+      "days": 0,
+      "group": "case"
+    },
+    {
+      "label": "Household composition declaration",
+      "amount": 0,
+      "weight": 3,
+      "done": false,
+      "flag": false,
+      "days": 10,
+      "group": "means"
+    },
+    {
+      "label": "Bank statements (3 months)",
+      "amount": 0,
+      "weight": 4,
+      "done": false,
+      "flag": true,
+      "days": 7,
+      "group": "means"
+    },
+    {
+      "label": "Court notice copy",
+      "amount": 10,
+      "weight": 4,
+      "done": true,
+      "flag": false,
+      "days": 0,
+      "group": "case"
+    },
+    {
+      "label": "Prior decisions in the case",
+      "amount": 25,
+      "weight": 2,
+      "done": false,
+      "flag": true,
+      "days": 14,
+      "group": "case"
+    }
+  ]
+}
